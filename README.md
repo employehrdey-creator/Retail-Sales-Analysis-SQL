@@ -1,6 +1,6 @@
 # Retail-Sales-Analysis-SQL
 Retail Sales and Business Performance Analysis using MySQL. 
-#The analysis uses three relational tables: Customers, Orders and Products. A collection of 80 SQL queries was developed to extract business insights related to revenue, profit, customer purchasing behaviour, product performance and sales trends.
+#The analysis uses three relational tables: Customers, Orders and Products. A collection of  queries was developed to extract business insights related to revenue, profit, customer purchasing behaviour, product performance and sales trends.
 ## Project Objectives
 - Analyse overall business revenue, cost and net profit.
 - Identify top-performing customers and products.
@@ -17,7 +17,7 @@ Retail Sales and Business Performance Analysis using MySQL.
 ## Tools & Technologies
 - MySQL
 - SQL
-- MySQL Workbench / phpMyAdmin
+
 
 ## SQL Concepts Covered
 
@@ -98,6 +98,12 @@ The project demonstrates how SQL can be used to analyse business transactions, m
 - sales_analysis_queries.sql – Collection of 80 SQL queries.
 - README.md – Project documentation.
 - dataset/ – Customers, Orders and Products datasets (if permitted to share).
+- <img width="1366" height="768" alt="Screenshot (379)" src="https://github.com/user-attachments/assets/97655e87-20a8-4ed4-9ebd-1bbb6aa0a446" />
+<img width="1366" height="768" alt="Screenshot (380)" src="https://github.com/user-attachments/assets/424a9c01-6006-4912-9d15-760493b976ad" />
+<img width="1366" height="768" alt="Screenshot (381)" src="https://github.com/user-attachments/assets/d92949f1-2a38-4d22-8cdd-d1708c91e7cd" />
+<img width="1366" height="768" alt="Screenshot (382)" src="https://github.com/user-attachments/assets/685e22c9-b696-4d7d-8089-75c235f418a5" />
+<img width="1366" height="768" alt="Screenshot (383)" src="https://github.com/user-attachments/assets/9c4dbc2c-1599-4399-99c9-3e93c6a9b93f" />
+<img width="1366" height="768" alt="Screenshot (384)" src="https://github.com/user-attachments/assets/57f6f348-4126-488b-be03-4c95e9ff67fd" />
 - <img width="1366" height="768" alt="Screenshot (387)" src="https://github.com/user-attachments/assets/b0891d14-f8fb-4908-8353-8ee73506bfc0" />
 
 
