@@ -1,6 +1,9 @@
 # Retail-Sales-Analysis-SQL
 Retail Sales and Business Performance Analysis using MySQL. 
-#The analysis uses three relational tables: Customers, Orders and Products. A collection of  queries was developed to extract business insights related to revenue, profit, customer purchasing behaviour, product performance and sales trends.
+The analysis uses three relational tables: Customers, Orders and Products. A collection of  queries was developed to extract business insights related to revenue, profit, customer purchasing behaviour, product performance and sales trends.
+<a href="https://github.com/employehrdey-creator/Retail-Sales-Analysis-SQL/blob/main/Retail-Sales-Analysis.sql">
+    View My GitHub Project
+</a>
 ## Project Objectives
 - Analyse overall business revenue, cost and net profit.
 - Identify top-performing customers and products.
