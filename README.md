@@ -5,6 +5,7 @@ The analysis uses three relational tables: Customers, Orders and Products. A col
 <a href="https://github.com/employehrdey-creator/Retail-Sales-Analysis-SQL/blob/main/Retail-Sales-Analysis.sql">
     View My GitHub Project
 </a>
+#
 # Project Objectives
 - Analyse overall business revenue, cost and net profit.
 - Identify top-performing customers and products.
